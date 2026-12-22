@@ -1,0 +1,15 @@
+{
+  "name": "phantom-goal",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Phantom Goal football Telegram bot and dashboard",
+  "scripts": {"start": "node src/server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "grammy": "^1.30.0",
+    "helmet": "^8.0.0"
+  }
+}
